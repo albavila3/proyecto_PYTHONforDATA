@@ -2,12 +2,10 @@
 Proyecto: DataProject: Proyecto EDA con Python
 # 📊 Proyecto EDA – Campañas de marketing bancario
 
-EN PRIMER LUGAR:
 ## 🎯 Objetivo del proyecto
 El objetivo de este proyecto es realizar un Análisis Exploratorio de Datos (EDA) utilizando Python y Pandas sobre un conjunto de datos de campañas de marketing de un banco.
 La idea es explorar la información, limpiarla y obtener conclusiones que ayuden a entender mejor el comportamiento de los clientes.
 
-EN SEGUNDO LUGAR:
 ## 📁 Datos utilizados
 Se han utilizado dos fuentes de datos:
 
@@ -29,7 +27,6 @@ Información demográfica de clientes:
 - Fecha de alta como cliente
 - Visitas web mensuales
 
-EN TERCER LUGAR:
 ## 🧹 Limpieza de datos
 Antes de analizar, se prepararon los datos:
 ✔ Conversión de fechas a formato fecha  
@@ -51,7 +48,6 @@ Se crearon gráficos para ver mejor los patrones:
 📌 Heatmap de correlaciones entre variables numéricas  
 Los gráficos ayudan a entender tendencias de forma visual.
 
-EN CUARTO LUGAR:
 ## 🧠 Conclusiones generales
 - No todos los clientes aceptan el depósito, hay diferencias claras  
 - La edad muestra cierta variabilidad entre grupos  
@@ -63,7 +59,6 @@ Este análisis permite tener una primera visión del comportamiento de los clien
 2. Ejecutar análisi: python scripts/02_eda.py
 
 
-EN QUINTO LUGAR:
 Este proyecto me ha ayudado a practicar:
 - Limpieza de datos con pandas  
 - Análisis exploratorio  
